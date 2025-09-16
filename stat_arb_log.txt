@@ -1,0 +1,4 @@
+Found pairs (or forced synthetic pair): [('SYN_X', 'SYN_Y', 0.0)]
+Estimated beta: 1.9980453045308129
+Performance metrics: {'sharpe': 9.99410508585358e-18, 'total_return': 1.1102230246251565e-16, 'max_drawdown': 1.4056866217771282}
+Saved CSV and pickle to /mnt/data/stat_arb_outputs
